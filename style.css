@@ -1,0 +1,30 @@
+body {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 40px auto;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2em;
+}
+
+.question {
+    background-color: #5c0a1e;
+    color: #ffffff;
+    font-size: 1.1em;
+    padding: 15px;
+    cursor: pointer;
+    border: 1px solid #8b1a33;
+}
+
+.answer {
+    font-size: 0.9em;
+    padding: 15px;
+    background-color: #111111;
+    color: #ffffff;
+}
